@@ -243,10 +243,11 @@ export const sheets = [
   { n: '07', title: 'Claude, connected to the live model', tag: 'AI · MCP' },
   { n: '08', title: 'Model checks that run while the team sleeps', tag: 'Batch & desktop' },
   { n: '09', title: 'Shipped, hosted and kept moving', tag: 'Azure · GitHub' },
-  { n: '10', title: 'Hours back in design', tag: 'Impact' },
-  { n: '11', title: 'Managers get clarity, teams get time back', tag: 'Why it matters' },
-  { n: '12', title: 'Architecture-trained, BIM-led, software-built', tag: 'Profile' },
-  { n: '13', title: "Let's automate the work around your design delivery", tag: 'Contact' },
+  { n: '10', title: 'Engineered software, not one-off scripts', tag: 'Engineering practice' },
+  { n: '11', title: 'Hours back in design', tag: 'Impact' },
+  { n: '12', title: 'Managers get clarity, teams get time back', tag: 'Why it matters' },
+  { n: '13', title: 'Architecture-trained, BIM-led, software-built', tag: 'Profile' },
+  { n: '14', title: "Let's automate the work around your design delivery", tag: 'Contact' },
 ];
 
 // Release counts per month, from each product's changelog (December to the 10th).

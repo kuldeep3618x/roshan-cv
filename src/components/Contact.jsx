@@ -28,7 +28,7 @@ export default function Contact() {
             <li>
               <span>Portfolio</span>
               <a href={profile.portfolioFile} target="_blank" rel="noreferrer">
-                Visual portfolio (PDF, 13 sheets)
+                Visual portfolio (PDF, 14 sheets)
               </a>
             </li>
             <li>

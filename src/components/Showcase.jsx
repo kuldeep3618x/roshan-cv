@@ -34,8 +34,8 @@ export default function Showcase() {
         <SectionHead kicker="Visual portfolio" title="The work, sheet by sheet" />
         <div className="showcase__bar">
           <p className="muted">
-            Thirteen sheets: the platform, the Revit and Navisworks add-ins, cloud checks, the MCP servers that connect Claude to live
-            models, batch engines, Azure and the release record. Click any sheet to open it full size; screens use sample data.
+            Fourteen sheets: the platform, the Revit and Navisworks add-ins, cloud checks, the MCP servers that connect Claude to live
+            models, batch engines, Azure, engineering practice and the release record. Click any sheet to open it full size; screens use sample data.
           </p>
           <div className="showcase__actions">
             <a className="btn btn--accent" href={profile.portfolioFile} target="_blank" rel="noreferrer">

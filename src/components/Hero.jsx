@@ -57,7 +57,7 @@ export default function Hero() {
           {STACK.map((s, i) => (
             <img key={s.src} className={`hero__sheet hero__sheet--${i + 1}`} src={s.src} alt={s.alt} width="640" height="452" />
           ))}
-          <span className="hero__stack-tag">13-sheet visual portfolio →</span>
+          <span className="hero__stack-tag">14-sheet visual portfolio →</span>
         </a>
       </div>
 
