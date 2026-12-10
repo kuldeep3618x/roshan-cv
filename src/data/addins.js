@@ -23,7 +23,7 @@ export const addins = [
     kind: 'Navisworks add-in tool',
     suite: 'navisworks-tools-suite',
     status: 'Deployed',
-    version: 'Navisworks Tools Suite v2.1.5 · since v1.0.0',
+    version: 'Navisworks Tools Suite v2.10.0 · since v1.0.0',
     stack: ['C#', '.NET Framework 4.8', 'WPF', 'Navisworks Clash API'],
     tagline: 'Review clash results across every test in one grid, filter to what matters, and record approval decisions with comments.',
     problem:
@@ -77,7 +77,7 @@ export const addins = [
     kind: 'Navisworks add-in tool',
     suite: 'navisworks-tools-suite',
     status: 'Deployed',
-    version: 'Navisworks Tools Suite v2.1.5 · since v1.1.0',
+    version: 'Navisworks Tools Suite v2.10.0 · since v1.1.0',
     stack: ['C#', '.NET Framework 4.8', 'WPF', 'Navisworks API', 'Excel export'],
     tagline: 'Check required element parameters across every element in the chosen model files, not only the ones involved in a clash.',
     problem:
@@ -132,7 +132,7 @@ export const addins = [
     kind: 'Navisworks add-in tool',
     suite: 'navisworks-tools-suite',
     status: 'Deployed',
-    version: 'Navisworks Tools Suite v2.1.5 · since v1.0.0',
+    version: 'Navisworks Tools Suite v2.10.0 · since v1.0.0',
     stack: ['C#', '.NET Framework 4.8', 'WPF', 'Navisworks API', 'HTML report'],
     tagline: 'Review and manage the comments on every saved viewpoint in one grid, and export them as CSV, Excel, XML or an HTML report.',
     problem:
@@ -185,7 +185,7 @@ export const addins = [
     kind: 'Navisworks add-in tool',
     suite: 'navisworks-tools-suite',
     status: 'Deployed',
-    version: 'Navisworks Tools Suite v2.1.5 · since v1.2.0',
+    version: 'Navisworks Tools Suite v2.10.0 · since v1.2.0',
     stack: ['C#', '.NET Framework 4.8', 'WPF', 'Navisworks native search'],
     tagline: 'Hide or show standard Revit categories across every loaded model in one pass, without building a search or selection set.',
     problem:
@@ -238,7 +238,7 @@ export const addins = [
     kind: 'Revit add-in tool',
     suite: 'revit-tools-suite',
     status: 'Deployed',
-    version: 'Revit Tools Suite v1.4.1 · since v1.0.0',
+    version: 'Revit Tools Suite v1.15.0 · since v1.0.0',
     stack: ['C#', 'Revit API', 'WPF', 'Excel / CSV'],
     tagline: 'See how complete the Clash Code and Clash Zone parameters are, fill them in bulk, map codes from a clash matrix and round-trip values through Excel.',
     problem:
@@ -291,7 +291,7 @@ export const addins = [
     kind: 'Revit add-in tool',
     suite: 'revit-tools-suite',
     status: 'Deployed',
-    version: 'Revit Tools Suite v1.4.1 · since v1.4.0',
+    version: 'Revit Tools Suite v1.15.0 · since v1.4.0',
     stack: ['C#', 'Revit API', 'WPF', 'Excel rule sheets'],
     tagline: 'Add shared parameters to a model from a shared parameter file, following rules kept in an Excel sheet, with a preview before anything changes.',
     problem:
@@ -344,7 +344,7 @@ export const addins = [
     kind: 'Revit add-in tool',
     suite: 'revit-tools-suite',
     status: 'Deployed',
-    version: 'Revit Tools Suite v1.4.1 · since v1.0.0',
+    version: 'Revit Tools Suite v1.15.0 · since v1.0.0',
     stack: ['C#', 'Revit API', 'WPF', 'CSV / Excel / JSON export'],
     tagline: 'Collect the model’s Revit warnings, group them, and fix the ones that can be fixed safely, always on the rows you ticked.',
     problem:
@@ -400,7 +400,7 @@ export const addins = [
     kind: 'Revit add-in tool',
     suite: 'revit-tools-suite',
     status: 'Deployed',
-    version: 'Revit Tools Suite v1.4.1 · since v1.4.0',
+    version: 'Revit Tools Suite v1.15.0 · since v1.4.0',
     stack: ['C#', 'Revit API', 'WPF'],
     tagline: 'Load or unload many Revit links in one step, picked by name and status or by your current Revit selection.',
     problem:
@@ -453,7 +453,7 @@ export const addins = [
     kind: 'Revit add-in tool',
     suite: 'revit-tools-suite',
     status: 'Deployed',
-    version: 'Revit Tools Suite v1.4.1 · since v1.1.0',
+    version: 'Revit Tools Suite v1.15.0 · since v1.1.0',
     stack: ['C#', '.NET 8', 'Revit API', 'WPF', 'Excel report'],
     tagline: 'Audit the open model against a QA test catalog, discipline by discipline, with editable settings and an Excel report. Read-only.',
     problem:
@@ -501,15 +501,15 @@ export const addins = [
     slug: 'parameter-updater',
     image: 'showcase/parameter-updater.jpg',
     n: '20',
-    name: 'Parameter Updater',
+    name: 'Parameter Mapper',
     kind: 'Revit add-in tool',
     suite: 'revit-tools-suite',
-    status: 'In progress',
-    version: 'Revit Tools Suite · planned for the next release',
+    status: 'Deployed',
+    version: 'Revit Tools Suite v1.15.0 · since v1.5.0',
     demo: 16,
     demoHint: 'Validate & Preview, edit a formula, Apply, then check the read-back.',
     stack: ['C#', 'Revit API', 'WPF', 'Excel mapping workbook'],
-    tagline: 'Update Type and Instance parameter values from an Excel mapping workbook, with formulas for asset codes, a preview and a read-back check.',
+    tagline: 'View, map, validate and update Type and Instance parameter values against an Excel mapping workbook, with formulas for asset codes, a compliance dashboard and a read-back check.',
     problem:
       'Asset and classification values are typed into elements by hand or pasted from spreadsheets, with no check that they landed, so models and registers drift apart.',
     outcome: [
@@ -523,7 +523,7 @@ export const addins = [
       rows: 2,
       nodes: [
         { id: 'user', label: 'BIM manager', sub: 'Asset data owner', col: 0, row: 0, kind: 'actor', desc: 'Owns the asset code rules and the mapping workbook.' },
-        { id: 'win', label: 'Parameter Updater', sub: 'Validate, preview, apply', col: 1, row: 0, kind: 'app', desc: 'Reads the workbook, matches rows to elements and shows what would be written before anything changes.' },
+        { id: 'win', label: 'Parameter Mapper', sub: 'Validate, preview, apply', col: 1, row: 0, kind: 'app', desc: 'Reads the workbook, matches rows to elements and shows what would be written before anything changes.' },
         { id: 'api', label: 'Revit API', sub: 'Type and instance parameters', col: 2, row: 0, kind: 'service', desc: 'Values are written inside a single transaction and read back afterwards.' },
         { id: 'sheet', label: 'Mapping workbook', sub: 'Category, Family, Type, Scope, Parameter, Value', col: 1, row: 1, kind: 'data', desc: 'The only authority for values and formulas.' },
         { id: 'qa', label: 'QA/QC report', sub: 'Excel', col: 2, row: 1, kind: 'data', desc: 'What was written and what was read back, per element and parameter.' },
@@ -546,7 +546,7 @@ export const addins = [
       { t: 'The workbook is the only authority', d: 'Nothing is hard-coded in the add-in, so a change to a rule is a change to a spreadsheet, not a new build.' },
       { t: 'Formulas for asset codes', d: 'A value starting with = is a formula using any parameter name plus Category, Family, Type, Level, Id and a per-row counter, so codes are generated consistently instead of typed.' },
       { t: 'Verify instead of assuming', d: 'Every written value is read back and compared, so a silent failure shows up in the report instead of in the model six weeks later.' },
-      { t: 'Marked as in progress', d: 'This tool is not yet part of a released suite version. It is planned for the next Revit Tools Suite release.' },
+      { t: 'Shipped as Parameter Mapper', d: 'Released in Revit Tools Suite v1.5.0, where it replaced the planned Parameter Updater and added a compliance dashboard, parameter coverage and Auto-Map against the reference workbook.' },
     ],
   },
 ];

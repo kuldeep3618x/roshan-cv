@@ -3,34 +3,40 @@
 export const profile = {
   name: 'J K Roshan Kerketta',
   short: 'Roshan Kerketta',
-  title: 'BIM Manager',
-  tagline: 'Information Management  ·  Digital Delivery & Automation',
+  title: 'AI & Automation Engineer',
+  subtitle: 'BIM Manager · AEC Software Developer',
+  tagline: 'I design, build and ship the Revit and Navisworks add-ins, APS cloud platforms and AI tools that give BIM teams their design time back.',
   location: 'Dubai, UAE',
-  email: 'kuldeep3618x@gmail.com',
+  email: 'jkroshan.kerketta@gmail.com',
   linkedin: 'https://www.linkedin.com/in/j-k-roshan-kerketta-a2a4a669',
   linkedinLabel: 'linkedin.com/in/j-k-roshan-kerketta',
+  github: 'https://github.com/kuldeep3618x',
+  githubLabel: 'github.com/kuldeep3618x',
+  site: 'https://kuldeep3618x.github.io/roshan-cv/',
   cvFile: 'Roshan_Kerketta_CV.pdf',
+  portfolioFile: 'Roshan_Kerketta_Visual_Portfolio.pdf',
 };
 
 export const stats = [
-  { value: '11+', label: 'Years of experience' },
-  { value: '12', label: 'Add-in tools in 2 suites' },
-  { value: '3', label: 'Giga-scale projects' },
-  { value: '5+', label: 'Platforms: Revit · ACC · APS · Power BI' },
+  { value: '11+', label: 'Years in AEC' },
+  { value: '24', label: 'Revit & Navisworks tools in 2 suites' },
+  { value: '104', label: 'Versioned releases across 3 products' },
+  { value: '4', label: 'Web apps live on Azure' },
+  { value: '2', label: 'MCP servers connecting Claude to live models' },
 ];
 
 export const summary = [
-  'BIM Manager and Lead Architect with 11+ years in BIM management, information management and design automation, delivering large-scale, complex, multidisciplinary projects — airports, stadiums, high-rise towers and giga-projects.',
-  'I define project information strategy, develop BIM Execution Plans (BEP), and set up and manage Common Data Environment (CDE) structures, workflows and protocols in Autodesk Construction Cloud (ACC) in line with ISO 19650, keeping information structured, governed and consistent across all disciplines.',
-  'I am also a hands-on developer: I ship the tools teams use in C#, JavaScript/TypeScript, Python and Dynamo — two installable add-in suites for Navisworks and Revit (12 tools), and Autodesk Platform Services (APS) web apps with React and Node.js that connect ACC to Power BI and Microsoft Fabric. I use AI-assisted development to ship internal tools faster, turning repetitive BIM and data tasks into reliable, self-service applications.',
+  'Architect-turned AEC software engineer with 11+ years on airports, stadiums, high-rise towers and giga-projects, including two years as a Software Developer at AECOM. Today I am a BIM Manager who designs, builds and maintains the applications and plugins project teams use every day.',
+  'Two versioned add-in suites (24 tools for Revit 2024 to 2027 and Navisworks), BIM-Q Central, an Autodesk Platform Services (APS) platform deployed on Azure, overnight batch-QA engines, and MCP servers that let Claude query and analyse live Revit and Navisworks models.',
+  'I develop AI-first with Claude Code and my own library of 22 skills and 11 agents for coding standards, release pipelines and Azure deployment. Grounded in ISO 19650 information management, BEP and ACC CDE governance, so the tools fit how projects are really delivered.',
 ];
 
 export const focus = [
-  { name: 'BIM Management & Coordination', pct: 95 },
-  { name: 'Revit / Navisworks Add-in Development', pct: 90 },
-  { name: 'Autodesk Platform Services (APS)', pct: 85 },
-  { name: 'Power Platform & Dashboards', pct: 85 },
-  { name: 'AI-Assisted Development', pct: 80 },
+  { name: 'Revit / Navisworks Add-in Development', pct: 92 },
+  { name: 'BIM & Information Management (ISO 19650)', pct: 92 },
+  { name: 'Autodesk Platform Services (APS) & Azure', pct: 86 },
+  { name: 'AI Agents, MCP & Claude Code', pct: 85 },
+  { name: 'Power BI, Fabric & Dashboards', pct: 82 },
 ];
 
 export const projects = [
@@ -44,14 +50,24 @@ export const projects = [
 
 export const portfolio = [
   {
-    name: 'ClashCommentSync',
-    stack: 'C# · ClosedXML',
-    text: 'Exports and imports Clash Detective comments through Excel for offline review, with bulk sync back into the model.',
+    name: 'MCP servers for Revit and Navisworks',
+    stack: 'C# · MCP C# SDK · .NET 8 · Revit 2024–2027',
+    text: 'Let Claude Desktop or Claude Code query, analyse and, only after a person switches on Allow Changes, edit live models: element queries, batch parameter edits with a dry run, ray-cast clear heights, travel distances and sight lines.',
   },
   {
-    name: 'pyRevit Workset Manager',
-    stack: 'Python · WPF · Revit 2025',
-    text: 'Extension for bulk workset assignment with category/family grouping and Excel rule import.',
+    name: 'NavisBatch Pro and RevitBatch',
+    stack: '.NET 8 Blazor Hybrid · MVVM · Task Scheduler',
+    text: 'Overnight engines that open every federated model on a schedule, run the model checkers and file each report into the project\'s ACC folders, with a Studio app for jobs, schedules and run history.',
+  },
+  {
+    name: 'Misaha: area, code and CAD',
+    stack: '.NET 8 Blazor Hybrid · ACadSharp · AI assistant',
+    text: 'AI App Challenge entry. Reads PDF, DXF and DWG drawings, detects rooms, flags stated vs measured areas and checks FAR, occupant load and egress against UAE, Saudi and Egyptian codes.',
+  },
+  {
+    name: 'Claude engineering library',
+    stack: 'Claude Code · 22 skills · 11 agents',
+    text: 'Reusable skills and specialist agents (Revit and Navisworks add-in engineers, APS web-app builder, Azure deployer, release manager, code reviewer) that carry my coding, release and deployment standards into every new project.',
   },
   {
     name: 'ACC → Power BI Pipeline',
@@ -67,7 +83,9 @@ export const portfolio = [
 
 export const skillGroups = [
   { title: 'Autodesk platform', items: ['Revit', 'Navisworks Manage', 'AutoCAD', 'Civil 3D', 'Dynamo', 'Autodesk Construction Cloud (ACC)', 'Autodesk Platform Services (APS / Forge)'] },
-  { title: 'Development & automation', items: ['C# / .NET', 'Revit, Navisworks & Civil 3D API', 'Python', 'pyRevit', 'JavaScript', 'TypeScript', 'React', 'Node.js', 'Power BI', 'Power Automate', 'Power Apps', 'WiX / MSI installers', 'Git', 'Azure'] },
+  { title: 'AI & agents', items: ['Claude Code', 'Model Context Protocol (MCP) servers', 'Claude skills & agents', 'AI-assisted code review', 'Copilot / Gemini integration'] },
+  { title: 'Development & automation', items: ['C# / .NET 4.8, 8, 10', 'Revit, Navisworks & Civil 3D API', 'WPF', 'Blazor Hybrid', 'Python', 'pyRevit', 'TypeScript', 'React', 'Node.js / Express', 'SQLite', 'WiX / MSI installers', 'Git & GitHub'] },
+  { title: 'Cloud & data', items: ['Azure App Service', 'Azure Static Web Apps', 'Azure Functions', 'APS Design Automation', 'Power BI', 'Microsoft Fabric / OneLake', 'Power Automate', 'Power Apps'] },
   { title: 'Information management', items: ['ISO 19650', 'BIM Execution Plans (BEP)', 'CDE setup & governance', 'Clash coordination', 'MEP coordination', 'Authority submittals'] },
 ];
 
@@ -78,6 +96,8 @@ export const toolUsage = [
   { name: 'C# / .NET (Revit & Navisworks API)', pct: 87 },
   { name: 'APS', pct: 85 },
   { name: 'Power BI / Automate / Apps', pct: 85 },
+  { name: 'Claude Code & MCP', pct: 85 },
+  { name: 'Azure & APS web apps', pct: 84 },
   { name: 'Dynamo', pct: 78 },
 ];
 
@@ -89,12 +109,12 @@ export const experience = [
     place: 'Dubai, UAE',
     current: true,
     bullets: [
-      'Lead BIM and information management strategy, standards and execution planning across live projects: model quality, information delivery and clash resolution.',
-      'Set up and manage Common Data Environment (CDE) structures, workflows and protocols in Autodesk Construction Cloud (ACC), working to ISO 19650 and keeping information governed across all disciplines.',
-      'Ship two versioned, installable add-in suites: the Navisworks Tools suite v2.1.5 (Clash Tolerance, Approval, Analyser, Parameter Checker, Viewpoint Comments, Hide By Category) and the Revit Tools suite v1.4.1 (Clash and Shared Parameters, Warning Remover, Workset Assigner, Link Loader, Model Health Check). Every tool has its own page, demo and walkthrough on this site; Parameter Updater is in progress.',
-      'Built and deployed BIM-Q Central, an APS platform tracking model-sharing compliance and issues per trade in ACC, with AddinHub to deploy, roll back and monitor add-ins by user or office.',
-      'Built an ACC to Microsoft Fabric data pipeline (APS Model Derivative, OneLake/Delta tables) feeding Power BI model and data quality reporting.',
-      'Apply AI tools and scripting to turn repetitive BIM workflows into reusable applications.',
+      'Drive BIM automation and digital delivery: identify repetitive work with project teams, then design, build, release and support the tool that removes it, from requirement to signed installer, user guide and training.',
+      'Built and maintain the Revit Tools Suite (14 tools, v1.15.0) and the Navisworks Tools Suite (10 tools, v2.10.0), with semantic versioning, changelogs and one-command release scripts. Every tool has its own page and demo on this site.',
+      'Built and deployed BIM-Q Central on Azure: an APS platform for model-sharing compliance, issues, model performance and TIDP/MIDP progress, with AddinHub to deploy, roll back and monitor add-ins across offices.',
+      'Brought AI into the delivery workflow: MCP servers that connect Claude to live Revit and Navisworks models, and a shared library of Claude skills and agents that encodes our coding, release and deployment standards.',
+      'Built overnight batch QA (NavisBatch, RevitBatch) and cloud model health checks, so model quality reports land in ACC before coordination starts.',
+      'Set up and govern CDE structures, workflows and protocols in ACC to ISO 19650; lead BIM strategy, BEP and clash coordination on live projects.',
     ],
   },
   {
@@ -210,4 +230,31 @@ export const credentials = {
     { name: 'Hindi', level: 'Native / bilingual' },
   ],
   honors: ['NASA Industrial Design Trophy, 2011'],
+};
+
+// The visual portfolio: one image per sheet of the PDF (public/portfolio/sheet-NN.jpg).
+export const sheets = [
+  { n: '01', title: 'Automation that gives BIM teams their design time back', tag: 'Cover' },
+  { n: '02', title: 'BIM-Q Central, the command centre of BIM', tag: 'Platform' },
+  { n: '03', title: 'The Revit add-ins, in one ribbon tab', tag: 'Revit' },
+  { n: '04', title: 'The real windows, inside Revit', tag: 'Revit' },
+  { n: '05', title: 'Model Health Check and TIDP/MIDP, rules to results', tag: 'Cloud checks' },
+  { n: '06', title: 'One Navisworks ribbon tab, ten tools', tag: 'Navisworks' },
+  { n: '07', title: 'Claude, connected to the live model', tag: 'AI · MCP' },
+  { n: '08', title: 'Model checks that run while the team sleeps', tag: 'Batch & desktop' },
+  { n: '09', title: 'Shipped, hosted and kept moving', tag: 'Azure · GitHub' },
+  { n: '10', title: 'Hours back in design', tag: 'Impact' },
+  { n: '11', title: 'Managers get clarity, teams get time back', tag: 'Why it matters' },
+  { n: '12', title: 'Architecture-trained, BIM-led, software-built', tag: 'Profile' },
+  { n: '13', title: "Let's automate the work around your design delivery", tag: 'Contact' },
+];
+
+// Release counts per month, from each product's changelog (December to the 10th).
+export const releases = {
+  months: ['Sep', 'Oct', 'Nov', 'Dec'],
+  rows: [
+    { name: 'Navisworks Tools', counts: [13, 16, 12, 2], total: 44 },
+    { name: 'BIM-Q Central', counts: [0, 23, 8, 2], total: 33 },
+    { name: 'Revit Tools', counts: [5, 11, 9, 2], total: 27 },
+  ],
 };

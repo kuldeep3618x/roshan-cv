@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { profile } from '../data/cv.js';
+import { GitHubIcon } from './Hero.jsx';
 
 export default function Nav({ sections, active, theme, onToggleTheme }) {
   const [open, setOpen] = useState(false);
@@ -26,6 +27,9 @@ export default function Nav({ sections, active, theme, onToggleTheme }) {
         </nav>
 
         <div className="nav__actions">
+          <a className="icon-btn" href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub profile" title="GitHub">
+            <GitHubIcon />
+          </a>
           <button
             type="button"
             className="icon-btn"

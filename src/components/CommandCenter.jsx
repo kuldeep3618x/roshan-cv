@@ -36,15 +36,15 @@ const ISSUES = [
 ];
 
 const ADDINS = [
-  { name: 'Workset Assigner', host: 'Revit', ver: 'v1.4.1', adoption: 92, on: true },
-  { name: 'Clash Tolerance', host: 'Navisworks', ver: 'v2.1.5', adoption: 81, on: true },
-  { name: 'Clash Analyser', host: 'Navisworks', ver: 'v2.1.5', adoption: 67, on: true },
-  { name: 'Link Loader', host: 'Revit', ver: 'v1.4.1', adoption: 23, on: false },
+  { name: 'Workset Assigner', host: 'Revit', ver: 'v1.15.0', adoption: 92, on: true },
+  { name: 'Clash Tolerance', host: 'Navisworks', ver: 'v2.10.0', adoption: 81, on: true },
+  { name: 'Clash Analyser', host: 'Navisworks', ver: 'v2.10.0', adoption: 67, on: true },
+  { name: 'Link Loader', host: 'Revit', ver: 'v1.15.0', adoption: 23, on: false },
 ];
 
 const FEED = [
   'Model health check passed: Tower A (ARC)',
-  'Add-in v1.4.1 rolled out to 3 offices',
+  'Add-in v1.15.0 rolled out to 3 offices',
   'MIDP check: 39 deliverables missing this week',
   'Clash Analyser opened in 14 sessions today',
   'New ACC issue batch synced (52 items)',

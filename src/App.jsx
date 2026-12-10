@@ -7,7 +7,8 @@ import Projects from './components/Projects.jsx';
 import Portfolio from './components/Portfolio.jsx';
 import Workspace from './components/Workspace.jsx';
 import CommandCenter from './components/CommandCenter.jsx';
-import Development from './components/Development.jsx';
+import Showcase from './components/Showcase.jsx';
+import BuildProfile from './components/BuildProfile.jsx';
 import Skills from './components/Skills.jsx';
 import Experience from './components/Experience.jsx';
 import Credentials from './components/Credentials.jsx';
@@ -16,10 +17,10 @@ import ToolPage from './pages/ToolPage.jsx';
 
 const SECTIONS = [
   { id: 'about', label: 'About' },
-  { id: 'projects', label: 'Projects' },
+  { id: 'showcase', label: 'Portfolio' },
   { id: 'tools', label: 'Tools' },
+  { id: 'build', label: 'How I build' },
   { id: 'bim-q-central', label: 'BIM-Q Central' },
-  { id: 'workspace', label: 'Workspace' },
   { id: 'skills', label: 'Skills' },
   { id: 'experience', label: 'Experience' },
   { id: 'contact', label: 'Contact' },
@@ -91,10 +92,11 @@ export default function App() {
           <>
             <Hero />
             <About />
-            <Projects />
+            <Showcase />
             <Portfolio />
+            <BuildProfile />
             <CommandCenter />
-            <Development />
+            <Projects />
             <Workspace />
             <Skills />
             <Experience />

@@ -18,6 +18,11 @@ Components in `src/components/` only render that data, so CV edits never touch t
 
 The downloadable CV is `public/Roshan_Kerketta_CV.pdf`. Replace it when the CV changes.
 
+The visual portfolio is `public/Roshan_Kerketta_Visual_Portfolio.pdf`, with one image per sheet in
+`public/portfolio/` (`sheet-NN.jpg` and `sheet-NN-thumb.jpg`) for the gallery. Build the public PDF with
+`python tools/public_portfolio.py <application portfolio.pdf> <Montserrat fonts dir>`, which replaces the
+lines that name the employer an application was sent to; re-render the sheet images afterwards.
+
 ## Notes
 
 - Light and dark themes (follows the system setting, toggle in the nav, remembered per browser).
