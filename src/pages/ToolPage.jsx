@@ -10,9 +10,9 @@ export default function ToolPage({ slug }) {
 
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = tool ? `${tool.name} — Roshan Kerketta` : 'Roshan Kerketta — BIM Manager';
+    document.title = tool ? `${tool.name} — Roshan Kerketta` : 'Roshan Kerketta — AI & Automation Engineer · BIM Manager';
     return () => {
-      document.title = 'Roshan Kerketta — BIM Manager';
+      document.title = 'Roshan Kerketta — AI & Automation Engineer · BIM Manager';
     };
   }, [slug, tool]);
 
