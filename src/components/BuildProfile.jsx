@@ -113,27 +113,21 @@ export default function BuildProfile() {
 
           <Reveal className="bcard bcard--gh" delay={160}>
             <p className="bcard__kicker">GitHub</p>
-            <h3>On GitHub since 2019</h3>
+            <h3>Code and portfolios on GitHub</h3>
             <ol className="ghline">
               <li>
-                <b>2019</b> pyRevit and Dynamo scripting
+                <b>Build Site</b> a playable 3D portfolio of the tools
               </li>
               <li>
-                <b>2022</b> Forge, Design Automation and C# add-ins
+                <b>Portfolio app</b> React portfolio of BIM automation and AI tooling
               </li>
               <li>
-                <b>2023</b> Revit SDK samples, Dynamo sandbox
-              </li>
-              <li>
-                <b>2026</b> Add-in suites, APS platform, MCP servers, batch engines (private repositories)
+                <b>Product code</b> add-in suites, APS platform, MCP servers and batch engines (private repositories)
               </li>
             </ol>
             <div className="bcard__links">
               <a className="btn btn--ghost" href={profile.github} target="_blank" rel="noreferrer">
                 <GitHubIcon /> {profile.githubLabel}
-              </a>
-              <a className="btn btn--ghost" href="https://github.com/kuldeep3618x/roshan-cv" target="_blank" rel="noreferrer">
-                This site's source ↗
               </a>
             </div>
           </Reveal>
